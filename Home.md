@@ -1,0 +1,1 @@
+Dear all, My name is Noura, and I attend Marymount University where I major in computer science. This is my second year of college, and I enjoy cooking and baking. I adore Asian cuisine and sketching, but I am regrettably not very talented at either—or perhaps I haven't tried. When I take my child out, I prefer to walk a lot.
